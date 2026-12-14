@@ -1,0 +1,6 @@
+{
+  "name": "FreshMart Nepal",
+  "description": "Fresh & healthy online grocery store with Nepali Rupees (Rs.) pricing, automatic cart totals, and instant checkout.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
